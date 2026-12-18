@@ -75,6 +75,7 @@ const REPERTOIRE = [
    tickets (mag je weglaten): link naar de kaartverkoop
    --------------------------------------------------------- */
 const AGENDA = [
+  { datum: '2027-02-06', tijd: '20:30', zaal: "JoJo's", plaats: 'Wageningen', status: 'gratis' },
   { datum: '2027-02-27', tijd: '20:00', zaal: 'Besloten optreden', zaal_de: 'Private Veranstaltung', zaal_en: 'Private event', plaats: 'Rees', land: 'DE', status: 'besloten' },
   { datum: '2027-03-17', tijd: '20:00', zaal: 'Besloten optreden', zaal_de: 'Private Veranstaltung', zaal_en: 'Private event', plaats: 'Duisburg', land: 'DE', status: 'besloten' },
   { datum: '2027-04-17', tijd: '20:00', zaal: 'Laut & Lauter', plaats: 'Goch-Hommersum', land: 'DE', status: 'gratis' },
